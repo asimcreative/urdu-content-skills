@@ -186,7 +186,7 @@ a{color:var(--accent)}
 header.hero{background:var(--accent);color:#fff;padding:48px 0 40px}
 header.hero a{color:#fff}
 header.hero h1{margin:0 0 12px;font-size:clamp(28px,4vw,44px);line-height:1.15}
-header.hero p{margin:0;max-width:960px;font-size:18px;opacity:.95}
+header.hero p{margin:0;font-size:18px;opacity:.95}
 .crumbs{font-size:14px;margin-bottom:14px;opacity:.9}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{display:inline-block;padding:10px 18px;border-radius:8px;background:#fff;color:var(--accent)!important;font-weight:600;text-decoration:none}
@@ -196,7 +196,7 @@ pre{background:#17202a;color:#e8eef2;padding:14px 16px;border-radius:8px;overflo
 pre code{background:none;color:inherit;padding:0}
 main section{padding:36px 0;border-bottom:1px solid var(--line)}
 h2{font-size:26px;margin:0 0 16px}
-.note{background:#fff8e6;border:1px solid #f0d58a;padding:12px 16px;border-radius:8px;max-width:1100px}
+.note{background:#fff8e6;border:1px solid #f0d58a;padding:12px 16px;border-radius:8px}
 .install{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
 .search{width:100%;max-width:520px;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:8px;margin-bottom:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
