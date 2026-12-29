@@ -156,6 +156,7 @@ const icon = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewB
 const ldScript = (data) => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 const person = { '@type': 'Person', name: author.name, url: author.url };
 const clip = (text, max = 158) => (text.length <= max ? text : `${text.slice(0, max).replace(/\s+\S*$/, '')}...`);
+const image = existsSync(join(root, 'social.png')) ? `${site}social.png` : null;
 const head = ({ title, description, url, css, ld, type = 'website' }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -170,7 +171,7 @@ const head = ({ title, description, url, css, ld, type = 'website' }) => `<!DOCT
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(clip(description, 200))}">
 <meta property="og:url" content="${url}">
-<meta name="twitter:card" content="summary">
+${image ? `<meta property="og:image" content="${image}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(repo.title)}: ${n} free agent skills">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="${image}">` : '<meta name="twitter:card" content="summary">'}
 <link rel="icon" href="${icon}">
 <link rel="sitemap" type="application/xml" href="${site}sitemap.xml">
 <link rel="stylesheet" href="${css}">
