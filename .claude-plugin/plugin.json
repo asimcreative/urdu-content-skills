@@ -1,0 +1,22 @@
+{
+  "name": "urdu-content-skills",
+  "version": "1.0.0",
+  "description": "Writing, translating and proofreading Urdu and Roman Urdu content. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/urdu-content-skills/",
+  "repository": "https://github.com/asimcreative/urdu-content-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "urdu",
+    "roman-urdu",
+    "urdu-language"
+  ]
+}
