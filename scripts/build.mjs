@@ -176,7 +176,7 @@ const head = ({ title, description, url, css, ld, type = 'website' }) => `<!DOCT
 <link rel="stylesheet" href="${css}">
 ${ldScript(ld)}
 </head>`;
-const footer = `<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/${owner}/web-dev-skills">web-dev-skills</a>, <a href="https://${owner}.github.io/">all projects</a>.</footer>`;
+const footer = `<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://${owner}.github.io/skills/">every agent skill in one list</a>, <a href="https://${owner}.github.io/">all projects</a>.</footer>`;
 
 write('style.css', `:root{--accent:${accent};--ink:#17202a;--muted:#5b6672;--line:#e3e7eb;--bg:#f6f8f9}
 *{box-sizing:border-box}
