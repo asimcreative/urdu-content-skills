@@ -1,10 +1,10 @@
 ---
 name: urdu-tone-and-register
-description: "Sets the right Urdu tone for a brand or message: how to address the reader (aap, tum, tu), how formal the vocabulary is, how much English to mix in, and how to avoid guessing the reader's gender. Produces a short voice chart with sample lines. Use when someone asks how formal their Urdu should be, wants a brand voice in Urdu or Roman Urdu, says their text sounds too bookish or too casual, or needs one message rewritten for different audiences."
+description: "Sets the right Urdu tone and formality for a brand or message: aap, tum or tu, how formal the words are, how much English to mix in, and how to write without guessing the reader's gender. Produces a short voice chart with sample lines. Use when someone asks how formal their Urdu should be, wants a brand voice in Urdu or Roman Urdu, says their text sounds too bookish, too casual or rude, or needs one message rewritten for different audiences."
 license: MIT
 ---
 
-# Urdu Tone and Register
+# Urdu Tone, Formality and Register
 
 Urdu has a wide range between the plain speech of a market and the Persian and Arabic vocabulary of a newspaper editorial, plus a third layer of English mixed into urban speech. The same request can sound warm, stiff or rude depending on the choices. This skill picks the level on purpose and writes it down so everyone on a team sounds the same.
 
@@ -44,7 +44,7 @@ Formal suits government, legal, news and religious content. Everyday suits most 
 Urdu marks gender in many verbs and adjectives: آپ آئے (to a man), آپ آئیں (to a woman). Brand messages go to everyone, so restructure:
 
 - Subjunctive and polite imperative forms are not gendered: "آپ آرڈر کریں", "تشریف لائیں".
-- Put the noun first: "آپ کا آرڈر موصول ہو گیا ہے" instead of "آپ نے آرڈر کر دیا".
+- Make the thing the subject: "آپ کا آرڈر کل تک پہنچ جائے گا" instead of "آپ کل تک آرڈر وصول کر لیں گے" (لیں گے or لیں گی depends on the reader). Future, continuous and habitual forms aimed at the reader (کریں گے، کر رہے ہیں، چاہتے ہیں) are gendered. A past verb with نے follows the object, so "آپ نے آرڈر دیا" is safe.
 - Ask about the thing, not the person: "آپ کا دن کیسا رہا؟" instead of "آپ کیسے ہیں / کیسی ہیں؟"
 - Do not default to "bhai" or "sir" in replies. Many customers are women, and both words then feel careless. "Ji" or the person's name with "sahab" or "sahiba", once known, is safer.
 

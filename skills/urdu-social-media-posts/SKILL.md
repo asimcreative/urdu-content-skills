@@ -1,10 +1,10 @@
 ---
 name: urdu-social-media-posts
-description: Writes social media posts, captions and status updates in Urdu or Roman Urdu for Pakistani audiences, with a strong first line, one clear action, the right script for the platform, and care around religious and national occasions. Use when someone asks for an Urdu or Roman Urdu caption, a Facebook or Instagram post, an Eid, Ramadan or 14 August post, a WhatsApp status, or a week of posts for a small business.
+description: Writes social media posts, captions and status updates in Urdu or Roman Urdu for Pakistani audiences, with a strong first line, one clear action, the right script for the platform, and care around religious and national days. Use when someone asks for an Urdu or Roman Urdu caption, a Facebook or Instagram post in Urdu, an Eid, Ramadan or 14 August post, a WhatsApp status, or a week of Urdu posts for a small business.
 license: MIT
 ---
 
-# Urdu Social Media Posts
+# Urdu and Roman Urdu Social Media Posts
 
 A post in Urdu has a few seconds to earn a read. Most people scroll on a phone, in a mix of Roman Urdu, Urdu script and English. The posts that work say one thing, in the reader's own way of speaking, and tell them what to do next. This skill writes those posts and avoids the mistakes that make a brand look careless or offend people.
 
@@ -27,7 +27,7 @@ A post in Urdu has a few seconds to earn a read. Most people scroll on a phone, 
 
 1. **First line:** the reason to stop. A question the reader already has, a clear benefit, or news. Keep it to one short sentence because platforms cut captions after the first lines.
 2. **Body:** two to four short lines with the facts. One idea per line.
-3. **Action:** exactly one. "Order ke liye DM karein", "Location ke liye link dekhein". Two actions halve the response.
+3. **Action:** exactly one. "Order ke liye DM karein", "Location ke liye link dekhein". A second action splits attention, and readers often do neither.
 4. **Details:** price, area, timing, contact.
 5. **Hashtags:** a few that real people use. Check the tag on the platform before using it; do not invent "trending" tags.
 

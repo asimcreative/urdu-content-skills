@@ -1,10 +1,10 @@
 ---
 name: urdu-website-localization
-description: "Localizes a website or app into Urdu: right-to-left layout with lang and dir set, a licensed Urdu web font, translatable strings without word-order and gender bugs, Urdu plural rules, number and date formats, search normalization and a test plan on real phones. Use when someone wants an Urdu version of their site or app, asks how to add RTL Urdu support, sees broken Urdu layout or fonts, or needs app strings translated into Urdu."
+description: "Localizes a website or app into Urdu: right-to-left (RTL) layout with lang and dir set, a licensed Urdu web font, translatable strings without word-order and gender bugs, Urdu plural rules, number and date formats, search normalization and a test plan on real phones. Use when someone wants an Urdu version of their site or app, asks how to add RTL Urdu support or an Urdu font to a website, sees broken Urdu layout or fonts, or needs app strings translated into Urdu."
 license: MIT
 ---
 
-# Urdu Website Localization
+# Urdu Website and App Localization (RTL)
 
 An Urdu version of a site is more than translated strings. The layout must run right to left, the font must shape Nastaliq or Naskh properly, sentences built by gluing strings together break on Urdu word order and gender, and search must accept text typed on different keyboards. This skill plans and checks the whole job, from markup to the last test on a phone.
 

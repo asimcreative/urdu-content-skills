@@ -1,10 +1,10 @@
 ---
 name: urdu-unicode-cleanup
-description: Finds and fixes Urdu text that looks right but uses the wrong Unicode letters, such as Arabic ك and ي in place of Urdu ک and ی, broken PDF copies, stray tatweel and mixed digits, so search, sorting and fonts work. Use when Urdu search finds nothing, a site shows boxes or odd letter shapes, text copied from a PDF or an old Urdu page will not match, or someone asks to normalize or clean Urdu text.
+description: Finds and fixes Urdu text that looks right but uses the wrong Unicode letters, such as Arabic ك and ي in place of Urdu ک and ی, PDF presentation forms, stray tatweel and mixed digits, with a small Node.js script, so search, sorting and fonts work. Use when Urdu search finds nothing though the word is on the page, a site shows odd letter shapes, text copied from a PDF or an old Urdu page will not match, or someone asks to normalize Urdu text or fix Urdu typed on an Arabic keyboard.
 license: MIT
 ---
 
-# Urdu Unicode Cleanup
+# Urdu Unicode Cleanup: Fix Arabic Kaf, Yeh and PDF Text
 
 Urdu and Arabic share most letters in Unicode, but a few look almost the same and have different code points. Text typed on an Arabic keyboard, copied from a PDF, or converted from an old desktop publishing file often mixes them. The page looks fine to the eye, yet search for پاکستان does not find پاكستان, sorting breaks, and some fonts draw the wrong shapes. This skill finds those problems, fixes the safe ones automatically and lists the rest for a person to check.
 
@@ -36,14 +36,14 @@ Urdu, Persian and other languages share the U+06F0 digits. The font and the lang
 
 ## The helper script
 
-[normalize-urdu.mjs](normalize-urdu.mjs) needs Node.js 20 or newer and no packages. It writes the cleaned text and prints a count for every kind of change.
+[normalize-urdu.mjs](normalize-urdu.mjs) needs Node.js 20 or newer and no packages. It writes the cleaned text to the `--out` file, or to the screen without it, and prints a count for every kind of change, plus a count of invisible direction marks and stray byte order marks for you to check by hand.
 
 ```bash
 node normalize-urdu.mjs input.txt --out=clean.txt
 node normalize-urdu.mjs input.txt --out=clean.txt --digits=urdu --punct
 ```
 
-What it does by default: removes a byte order mark, sets LF line endings, turns presentation forms into letters (not word ligatures), applies NFC, maps Arabic kaf and yeh to Urdu, removes tatweel, collapses repeated spaces and removes spaces before Urdu punctuation.
+What it does by default: removes a byte order mark, sets LF line endings, turns presentation forms into letters (not word ligatures), applies NFC, maps Arabic kaf and yeh to Urdu, removes tatweel, collapses repeated spaces, removes spaces at line ends and before Urdu punctuation. It never removes the zero-width non-joiner.
 
 Options:
 

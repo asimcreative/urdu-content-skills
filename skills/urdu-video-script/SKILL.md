@@ -1,10 +1,10 @@
 ---
 name: urdu-video-script
-description: Writes video scripts in spoken Urdu or Roman Urdu for short reels and long videos, as a two-column script with what is seen and what is said, a hook in the opening seconds, timed sections and short on-screen text. Use when someone asks for a YouTube, reel or short video script in Urdu, a talking-head explainer, a product demo, a testimonial script, or wants their Urdu script to "sound natural on camera".
+description: Writes video scripts in spoken Urdu or Roman Urdu for short reels and long videos, as a two-column script with what is seen and what is said, a hook in the opening seconds, timed sections and short on-screen text. Use when someone asks for a YouTube video script in Urdu, a reel or short video script, a talking-head explainer, a product demo or testimonial script, or wants their Urdu script to "sound natural on camera".
 license: MIT
 ---
 
-# Urdu Video Script
+# Urdu Video Script Writing
 
 Written Urdu and spoken Urdu are far apart. A script copied from an article sounds like a news bulletin when read on camera. A good Urdu video script is written for the ear: short sentences, everyday words, the presenter's own way of speaking, and pictures doing part of the work. This skill builds that script and times it before anyone films.
 
@@ -22,7 +22,7 @@ Written Urdu and spoken Urdu are far apart. A script copied from an article soun
 - Everyday words over bookish ones: "shuru karein" rather than "aaghaz farmaiye", unless the channel is formal.
 - Repeat the key point near the end; viewers join late and drift.
 - Numbers are hard to hear. Say one number per sentence and show it on screen too.
-- Address the viewer as "aap" and avoid gendered verbs to the viewer: "aap dekhein" works for everyone, "aap aaye" does not.
+- Address the viewer as "aap" and avoid gendered verbs to the viewer: "aap dekhein" works for everyone, "aap aaye" and "aap soch rahe honge" do not.
 - Read every line aloud before you call it done. Any line the writer trips on, the presenter will trip on.
 
 ## Structure

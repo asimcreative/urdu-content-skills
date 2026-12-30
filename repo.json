@@ -1,26 +1,84 @@
 {
   "name": "urdu-content-skills",
   "title": "Urdu Content Skills",
-  "headline": "writing, translating and proofreading Urdu and Roman Urdu content",
-  "description": "Agent skills for writing, translating and proofreading Urdu content",
-  "intro": "Urdu Content Skills is a free, open-source collection of 16 agent skills for writing in Urdu and Roman Urdu: posts, video and voice-over scripts, product text, customer messages, translation, proofreading and Urdu websites. Each skill is a SKILL.md file that tells an agent what to ask first, how to get Urdu spelling, grammar and Unicode right, and what to check before anything goes out. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "writing Urdu content, English to Urdu translation, Roman Urdu spelling and Urdu proofreading",
+  "description": "Urdu content writing and translation agent skills, with Roman Urdu",
+  "intro": "Urdu Content Skills is a free, open-source collection of 16 agent skills for Urdu content writing and translation: English to Urdu and Urdu to English translation, Roman Urdu to Urdu script, Roman Urdu spelling, Urdu proofreading, social media posts, video and voice-over scripts, product descriptions, customer messages, Urdu subtitles and Urdu website localization. Each skill is a SKILL.md file that tells an agent what to ask first, how to get Urdu spelling, grammar and Unicode right, and what to check before anything goes out. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For Pakistani small businesses, content writers, social media managers, YouTubers, translators, developers building Urdu websites and apps, and anyone who writes for Urdu readers. You get skills that write natural Urdu instead of word-for-word translation, keep Roman Urdu spelling consistent, fix the hidden Arabic letters that break Urdu search, prepare text for voice-over, and check a sher before you credit it to a poet. The agent drafts and checks; you decide what is published or sent.",
   "accent": "#01411c",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "urdu", "roman-urdu", "urdu-language", "urdu-translation", "translation", "proofreading", "content-writing", "copywriting", "localization", "rtl", "nastaliq", "subtitles", "pakistan"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "urdu",
+    "roman-urdu",
+    "urdu-language",
+    "urdu-translation",
+    "translation",
+    "proofreading",
+    "content-writing",
+    "copywriting",
+    "localization",
+    "rtl",
+    "nastaliq",
+    "subtitles",
+    "unicode",
+    "urdu-nlp",
+    "pakistan"
+  ],
   "tryFirst": [
-    { "problem": "Our Roman Urdu captions spell the same word three different ways", "skill": "roman-urdu-style-guide" },
-    { "problem": "Searching our Urdu site finds nothing, though the word is on the page", "skill": "urdu-unicode-cleanup" },
-    { "problem": "Our English text was machine translated and sounds wrong in Urdu", "skill": "english-to-urdu-translation" },
-    { "problem": "Text-to-speech reads our Urdu prices and numbers wrongly", "skill": "urdu-voiceover-script-prep" },
-    { "problem": "Is this sher really by Iqbal before we print it on a banner?", "skill": "urdu-poetry-attribution-check" },
-    { "problem": "We need ready Urdu replies for order, delay and complaint messages", "skill": "urdu-customer-message-templates" }
+    {
+      "problem": "Our Roman Urdu captions spell the same word three different ways",
+      "skill": "roman-urdu-style-guide"
+    },
+    {
+      "problem": "Searching our Urdu site finds nothing, though the word is right there on the page",
+      "skill": "urdu-unicode-cleanup"
+    },
+    {
+      "problem": "Our English text was machine translated and sounds wrong in Urdu",
+      "skill": "english-to-urdu-translation"
+    },
+    {
+      "problem": "Text to speech reads our Urdu prices and phone numbers wrongly",
+      "skill": "urdu-voiceover-script-prep"
+    },
+    {
+      "problem": "Is this sher really by Iqbal? We want to print it on a banner",
+      "skill": "urdu-poetry-attribution-check"
+    },
+    {
+      "problem": "I need ready Urdu replies for order confirmation, delay and complaint messages",
+      "skill": "urdu-customer-message-templates"
+    }
   ],
   "faq": [
-    { "q": "What is the difference between Urdu script and Roman Urdu?", "a": "Urdu script is the right-to-left Perso-Arabic script, usually shown in the Nastaliq style. Roman Urdu is Urdu written in Latin letters, common on phones and social media in Pakistan. These skills handle both and help you choose one per audience and channel." },
-    { "q": "Is there a standard spelling for Roman Urdu?", "a": "No. There is no official Roman Urdu spelling, so people write the same word in several ways. The roman-urdu-style-guide skill helps you choose one spelling per word, write it down as a house style and apply it everywhere." },
-    { "q": "Why does Urdu search fail when the word is clearly on the page?", "a": "Often the text uses Arabic letters that look like Urdu ones, such as Arabic kaf (U+0643) instead of Urdu kaf (U+06A9), or Arabic yeh instead of Urdu yeh. The urdu-unicode-cleanup skill finds and fixes these and includes a small Node.js script." },
-    { "q": "Which font should I use for Urdu on a website?", "a": "Most Pakistani readers expect Nastaliq for body text and headings, while Naskh is clearer at small sizes. Noto Nastaliq Urdu is released under the SIL Open Font License, which allows web use; check the license of any other font before embedding it." },
-    { "q": "Can these skills translate legal or official documents into Urdu?", "a": "They can prepare a working draft and a term list, but contracts, court papers, medical instructions and visa documents need a qualified human translator, and often a certified translation. The skills say so and do not submit anything for you." }
+    {
+      "q": "What is the difference between Urdu script and Roman Urdu?",
+      "a": "Urdu script is the right-to-left Perso-Arabic script, usually shown in the Nastaliq style. Roman Urdu is Urdu written in Latin letters, common on phones and social media in Pakistan. These skills handle both and help you choose one per audience and channel."
+    },
+    {
+      "q": "How do I convert Roman Urdu to Urdu script correctly?",
+      "a": "Convert by word, not by letter: many Urdu sounds have two to four letters (for example س ص ث for s), so \"zaroor\" must become ضرور and not زرور. The roman-urdu-to-urdu-script skill does this and lists names and doubtful words for a native reader to confirm."
+    },
+    {
+      "q": "Is there a standard spelling for Roman Urdu?",
+      "a": "No. There is no official Roman Urdu spelling, so people write the same word in several ways. The roman-urdu-style-guide skill helps you choose one spelling per word, write it down as a house style and apply it everywhere."
+    },
+    {
+      "q": "Why does Urdu search fail when the word is clearly on the page?",
+      "a": "Often the text uses Arabic letters that look like Urdu ones, such as Arabic kaf (U+0643) instead of Urdu kaf (U+06A9), or Arabic yeh instead of Urdu yeh. The urdu-unicode-cleanup skill finds and fixes these and includes a small Node.js script."
+    },
+    {
+      "q": "Which font should I use for Urdu on a website?",
+      "a": "Most Pakistani readers expect Nastaliq for body text and headings, while Naskh is clearer at small sizes. Noto Nastaliq Urdu is released under the SIL Open Font License, which allows web use; check the license of any other font before embedding it."
+    },
+    {
+      "q": "Can these skills translate legal or official documents into Urdu?",
+      "a": "They can prepare a working draft and a term list, but contracts, court papers, medical instructions and visa documents need a qualified human translator, and often a certified translation. The skills say so and do not submit anything for you."
+    }
   ]
 }

@@ -1,10 +1,10 @@
 ---
 name: urdu-customer-message-templates
-description: Writes polite, clear customer service message templates in Roman Urdu and Urdu for order confirmation, cash on delivery checks, dispatch, delays, out-of-stock, complaints, returns and payment reminders, with fill-in fields and rules for consent and opt-out. Use when a shop or service wants ready replies in Urdu for chat apps, SMS or email, asks how to reply to an angry customer in Urdu, or wants its support team to sound the same.
+description: Writes polite, clear customer service message templates in Roman Urdu and Urdu for order confirmation, cash on delivery checks, dispatch, delays, out-of-stock, complaints, returns and payment reminders, with fill-in fields, wording that does not guess the customer's gender, and rules for consent and opt-out. Use when a shop or service wants ready Urdu replies for chat apps, SMS or email, asks for an order confirmation message in Roman Urdu, how to reply to an angry customer in Urdu, or wants its support team to sound the same.
 license: MIT
 ---
 
-# Urdu Customer Message Templates
+# Urdu Customer Service Message Templates
 
 Customer messages are short and get read on a phone, often in a hurry. In Urdu, tone is carried by small choices: آپ or تم, "karein" or "karo", a gendered verb that guesses wrong. Templates let a small team reply fast and still sound polite, correct and the same every time. This skill writes a template set that fits the business's real policies.
 
@@ -22,7 +22,7 @@ Templates must never promise more than the business does. Ask for:
 ## Writing rules for every template
 
 - Address as آپ / aap. Use the customer's name if known, with "sahab" or "sahiba" only when the gender is certain; otherwise the name alone or "ji".
-- Avoid gendered verbs to the customer: "aap ka order mil gaya hai" rather than "aap ne order kar diya".
+- Avoid verbs that change with the customer's gender. "Kya aap order confirm karna chahte hain?" guesses a man; a woman would be "chahti hain". Ask about the order instead ("Kya order confirm kar dein?") or use polite requests such as "bata dein" and "bhej dein", which are the same for everyone. Future and continuous forms aimed at the customer ("aap karenge", "aap soch rahe hain") carry gender too.
 - Put the most important fact first: the order number, the new date, the amount.
 - One message, one action for the customer. If they need to reply, say exactly what to reply.
 - Apologise once, plainly, and give the next step. Do not blame the courier or the customer.
@@ -47,13 +47,13 @@ Assalam o Alaikum {{name}}, aap ka order {{order_id}} hamein mil gaya hai. Total
 **Delay**
 
 ```text
-{{name}}, maazrat ke saath batana hai ke order {{order_id}} mein deri ho gayi hai. Nayi andaazan tareekh {{date}} hai. Agar aap intezar nahi karna chahte to bata dein, hum order cancel kar denge.
+{{name}}, maazrat ke saath batana hai ke order {{order_id}} mein deri ho gayi hai. Nayi andaazan tareekh {{date}} hai. Agar intezar mumkin na ho to bata dein, hum order cancel kar denge.
 ```
 
 **Out of stock**
 
 ```text
-{{name}}, maazrat, {{product}} is waqt stock mein nahi hai. Aap chahein to {{option}} bhej sakte hain, ya hum aap ka order cancel kar dein. Jo aap kahein.
+{{name}}, maazrat, {{product}} is waqt stock mein nahi hai. Aap chahein to hum is ki jagah {{option}} bhej dein, ya order cancel kar dein. Jo aap kahein.
 ```
 
 **First reply to a complaint**
@@ -96,4 +96,4 @@ Urdu script version of the confirmation, for customers who write in Urdu:
 
 ## Hand back
 
-Give the template set in both scripts if asked, the list of fields, and a note on any template that depends on a policy the user has not confirmed.
+Before handing back, read every template once only for gender: search for "chahte", "sakte", "gaye", "rahe" and their feminine forms, and rewrite any that point at the customer. Then give the template set in both scripts if asked, the list of fields, and a note on any template that depends on a policy the user has not confirmed.

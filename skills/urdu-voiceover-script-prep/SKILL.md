@@ -1,10 +1,10 @@
 ---
 name: urdu-voiceover-script-prep
-description: "Prepares Urdu text for a voice-over artist or a text-to-speech engine so it is read correctly the first time: numbers and prices written as spoken words, fractions like dedh and dhai, diacritics on words that can be misread, English terms handled, pauses marked and a pronunciation sheet. Use when Urdu text-to-speech mispronounces words or numbers, when sending a script to a voice artist, or when someone asks to make Urdu text ready for audio, an IVR menu or an audiobook."
+description: "Prepares Urdu text for a voice-over artist or a text-to-speech engine so it is read correctly the first time: numbers and prices written as spoken words, fractions like dedh and dhai, diacritics on words that can be misread, English terms handled, pauses marked and a pronunciation sheet. Use when Urdu text to speech (TTS) mispronounces words, prices or numbers, when sending an Urdu voice-over script to a voice artist, or when someone asks to make Urdu text ready for audio, an IVR phone menu or an audiobook."
 license: MIT
 ---
 
-# Urdu Voice-over Script Prep
+# Urdu Voice-over and Text-to-Speech Script Prep
 
 A script that reads well on paper can still fail in audio. A speech engine sees "Rs 1,500" and may read every digit, picks the wrong word for کیا, and reads an English brand name with an Urdu accent or skips it. A human voice artist does better but still guesses at names and figures. This skill turns a finished script into a reading script that removes the guessing.
 

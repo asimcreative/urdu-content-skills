@@ -2,7 +2,7 @@
   "name": "urdu-content-skills",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent skills for writing, translating and proofreading Urdu and Roman Urdu",
+  "description": "Urdu content writing and translation agent skills, with Roman Urdu",
   "type": "module",
   "license": "MIT",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",

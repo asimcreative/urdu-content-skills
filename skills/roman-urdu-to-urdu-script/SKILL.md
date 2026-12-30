@@ -1,10 +1,10 @@
 ---
 name: roman-urdu-to-urdu-script
-description: Converts Roman Urdu into correct Urdu script, choosing the right letter where several share one sound (س ص ث, ز ذ ض ظ, ت ط, ہ ح) and flagging words and names it cannot be sure of. Use when someone asks to write Roman Urdu in Urdu, convert a caption or transcript into Nastaliq script, turn "aap ka order confirm ho gaya" into Urdu, or fix Urdu typed by sound with wrong letters.
+description: Converts Roman Urdu to Urdu script by knowing the word, not by mapping letters, so it picks the right letter where several share one sound (س ص ث, ز ذ ض ظ, ت ط, ہ ح) and flags names and words it cannot be sure of. Use when someone needs a Roman Urdu to Urdu converter, asks to write Roman Urdu in Urdu, convert a caption or transcript into Urdu script, turn "aap ka order confirm ho gaya" into Urdu, or fix Urdu typed by sound with wrong letters.
 license: MIT
 ---
 
-# Roman Urdu to Urdu Script
+# Roman Urdu to Urdu Script Conversion
 
 Roman Urdu records sound. Urdu script records spelling, and many Urdu words come from Arabic and Persian with letters that sound the same but are not interchangeable. "zaroor" must become ضرور, never زرور. A converter that writes by sound produces text a Pakistani reader sees as wrong at once. This skill converts by knowing the word, not by mapping letters.
 
@@ -27,7 +27,8 @@ The writer must know the word. These sets cause most errors:
 | h | ہ ح | hamesha ہمیشہ, haal حال, hal (solution) حل |
 | a or i at the start | ا ع آ | aur اور, aurat عورت, ilm علم, aam (mango) آم, aam (common) عام |
 | k or q | ک ق | kaam کام, qalam قلم, waqt وقت, qeemat قیمت |
-| g or gh | گ غ | ghar گھر, gham غم, ghalat (often typed "galat") غلط |
+| g or gh | گ گھ غ | gaana گانا, ghar گھر, gham غم, ghalat (often typed "galat") غلط |
+| kh | کھ خ | khana (food) کھانا, khabar خبر, khush خوش |
 
 Roman writers often type "k" for ق and "g" for غ, so "kabool" is قبول and "galat" is غلط. Read the meaning, not the letters.
 
