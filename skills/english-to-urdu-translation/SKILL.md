@@ -1,6 +1,6 @@
 ---
 name: english-to-urdu-translation
-description: Translates English into natural Urdu or Roman Urdu by meaning rather than word for word, with a term list, choices on which English words to keep, and a back-translation check of key lines. Use when someone asks to translate English to Urdu, localize a flyer, notice, email, guide or website text for Pakistani readers, or fix a machine translation that "sounds Google translated".
+description: Translates English into natural Urdu or Roman Urdu by meaning, not word for word, with a term list, rules on which English words to keep, careful numbers and dates, and a back-translation check of key lines. Use when someone asks to translate English to Urdu, wants an English to Urdu translation of a flyer, notice, email, guide or website text for Pakistani readers, or needs to fix a machine translation that "sounds Google translated".
 license: MIT
 ---
 
@@ -44,7 +44,7 @@ Never coin a new Urdu word for a common English term. A reader who does not reco
 Check these first, because they appear in almost every machine output:
 
 - Wrong gender on verbs and adjectives, especially with feminine nouns such as بات، کتاب، ترقی.
-- Hindi vocabulary where Pakistani Urdu has its own word.
+- Hindi vocabulary where Pakistani Urdu has its own word, such as دھنیواد where readers expect شکریہ, or سمسیا for مسئلہ.
 - Rare dictionary words where people use the English word.
 - Literal idioms and English word order.
 - Arabic letter codes (ك، ي) that break search; see urdu-unicode-cleanup.

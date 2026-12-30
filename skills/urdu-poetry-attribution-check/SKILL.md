@@ -1,10 +1,10 @@
 ---
 name: urdu-poetry-attribution-check
-description: Checks whether an Urdu sher, ghazal line or quote is really by the poet it is credited to, and whether the wording is correct, using the poet's published collections and reliable poetry archives, then reports confirmed, misquoted, wrongly credited or unverified with the source. Use when someone wants to post or print a sher by Iqbal, Ghalib, Faiz, Faraz or another poet, asks "is this really by Iqbal", or needs poetry for a speech, card, banner or video.
+description: Checks whether an Urdu sher, ghazal line or poetry quote is really by the poet it is credited to, and whether the wording is correct, using the poet's published collections and reliable poetry archives, then reports confirmed, misquoted, wrongly credited or unverified with the source actually seen. Use when someone wants to post or print a sher by Iqbal, Ghalib, Faiz, Faraz or another poet, asks "is this really by Iqbal" or "who wrote this sher", or needs a verified verse for a speech, card, banner or video.
 license: MIT
 ---
 
-# Urdu Poetry Attribution Check
+# Urdu Poetry Attribution Check: Is This Sher Really by That Poet?
 
 Shers travel on social media with famous names attached, and many are wrongly credited or misquoted. Famous names such as Allama Iqbal and Mirza Ghalib are often added to verses they never wrote. Printing a wrong attribution on a banner or in a speech embarrasses the user in front of exactly the audience that knows poetry. This skill checks a verse before it is used and never presents a guess as a fact.
 
@@ -29,7 +29,7 @@ If you cannot open a source, say so. Never write a book title, page number or gh
 
 - **Anachronism.** Ghalib died in 1869 and Iqbal in 1938. A verse that mentions things from after their lifetimes, or uses modern English loanwords, is not theirs.
 - **Style and diction.** Iqbal's verse has recurring ideas and words (khudi, shaheen, momin) and a formal Persianized diction; a light, joking or romantic chat-style couplet credited to him is suspect. Style is a hint, not proof.
-- **Form.** A "sher" whose two lines do not share a meter, or that does not rhyme where the ghazal form needs it, is often a modern composition or a mangled quote. If you are not sure about meter, say that a person who knows Urdu prosody (aruz) should check it.
+- **Form.** A "sher" whose two lines do not share a meter, or, in a ghazal, whose second line does not end with the same rhyme (qafiya) and refrain (radif, if the ghazal has one) as the others, is often a modern composition or a mangled quote. If you are not sure about meter, say that a person who knows Urdu prosody (aruz) should check it.
 - **Prose quotes.** Motivational prose lines credited to poets, especially in images, are very often invented.
 - **No source line.** Images that give a name but no collection are the most common carriers of wrong credit.
 

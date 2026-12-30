@@ -1,10 +1,10 @@
 ---
 name: urdu-proofreading
-description: Proofreads Urdu script text for gender and verb agreement, the "ne" construction, spelling, hamza, spacing and punctuation, and returns a list of changes with reasons instead of a silent rewrite. Use when someone asks to check, correct or proofread Urdu, review an Urdu article, post, banner or translation before it goes out, or asks "is my Urdu correct".
+description: "Proofreads Urdu script text like a careful editor: gender and verb agreement, the \"ne\" construction, spelling, hamza, ہ and ھ, spacing and Urdu punctuation, and returns a table of changes with reasons instead of a silent rewrite. Use when someone asks to check, correct or proofread Urdu, wants an Urdu grammar check of an article, post, banner or translation before it goes out, or asks \"is my Urdu correct\"."
 license: MIT
 ---
 
-# Urdu Proofreading
+# Urdu Proofreading and Grammar Check
 
 Most errors in published Urdu are not rare words. They are agreement slips, Punjabi or English patterns carried into Urdu, uncertain spellings with hamza, and keyboard problems. A good proofread finds these, fixes them with the lightest touch, and explains each change so the writer learns. It does not rewrite the writer's style.
 
@@ -51,7 +51,7 @@ Read the whole text before marking anything. Note sentences that can be read two
 ## Pass three: spelling and typing
 
 - **Hamza words.** مسئلہ (not مسلہ), فائدہ (not فایدہ), جائزہ, گئے and گئی (not گیے).
-- **Two accepted forms.** لیے and لئے, دیے and دئیے, کیجیے and کیجئے are all seen. Many modern style guides prefer لیے, دیے and کیے for these words. Do not mark one as wrong; make the text consistent.
+- **Two accepted forms.** لیے and لئے, دیے and دئیے, کیجیے and کیجئے are all seen. Current usage leans toward لیے, دیے and کیے, but both forms appear in respected print. Do not mark one as wrong; make the text consistent.
 - **Letters with the same sound.** نظر (sight) and نذر (offering) are different words, as are صحیح and سہی. See the roman-urdu-to-urdu-script skill for the full sets.
 - **Silent waw.** خواب، خواہش، خود.
 - **Khari zabar.** اعلیٰ، ادنیٰ، تعالیٰ.

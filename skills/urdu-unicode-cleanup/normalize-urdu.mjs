@@ -32,8 +32,9 @@ text = swap(text, 'byte order mark removed', /^﻿/, () => '');
 text = swap(text, 'line endings set to LF', /\r\n?/g, () => '\n');
 
 // Presentation forms come from PDF copies and old converters. Word ligatures (U+FDF0 to U+FDFD) are left alone:
-// NFKC would expand a sign such as U+FDFA into a whole Arabic phrase.
-text = swap(text, 'presentation forms turned into normal letters', /[ﭐ-﷏ﹰ-ﻼ]/g, (c) => c.normalize('NFKC'));
+// NFKC would expand a sign such as U+FDFA into a whole Arabic phrase. The isolated harakat forms (U+FE70 and up)
+// expand to a space plus the mark, so the space is trimmed.
+text = swap(text, 'presentation forms turned into normal letters', /[ﭐ-﷏ﹰ-ﻼ]/g, (c) => c.normalize('NFKC').trim());
 text = text.normalize('NFC');
 
 text = swap(text, 'Arabic kaf (U+0643) to Urdu kaf (U+06A9)', /ك/g, () => 'ک');
@@ -56,6 +57,7 @@ if (flag('punct')) {
 }
 
 text = swap(text, 'repeated spaces collapsed', / {2,}/g, () => ' ');
+text = swap(text, 'spaces at line ends removed', / +$/gm, () => '');
 text = swap(text, 'space before Urdu punctuation removed', / +([۔،؟؛])/g, (m, p) => p);
 text = text.normalize('NFC');
 
@@ -67,5 +69,9 @@ for (const [rule, n] of Object.entries(counts)) console.error(`${rule}: ${n}`);
 const heh = [...new Set(text.match(/\S*ه\S*/g) ?? [])];
 if (heh.length) console.error(`Words still using Arabic heh (U+0647), check each by hand: ${heh.slice(0, 40).join(' ')}`);
 const ligatures = text.match(/[ﷰ-﷽]/g) ?? [];
+const marks = text.match(/[\u200E\u200F\u202A-\u202E\u2066-\u2069]/g) ?? [];
+if (marks.length) console.error(`Invisible direction marks left as they are, check whether each is wanted: ${marks.length}`);
+const boms = text.match(/\uFEFF/g) ?? [];
+if (boms.length) console.error(`Byte order marks inside the text, usually from joined files: ${boms.length}`);
 if (ligatures.length) console.error(`Word ligatures left as they are: ${ligatures.length}`);
 if (!Object.keys(counts).length) console.error('No changes needed.');

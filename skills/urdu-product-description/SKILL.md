@@ -1,10 +1,10 @@
 ---
 name: urdu-product-description
-description: Writes honest product titles and descriptions in Urdu or Roman Urdu for an online store, marketplace listing or social shop, built from a fact sheet so sizes, fabric, care, delivery and return terms are correct and claims are provable. Use when someone asks for an Urdu product description, a Roman Urdu listing for clothes, food, cosmetics or home goods, a size guide in Urdu, or wants their product page to answer the questions customers keep asking on chat.
+description: Writes honest product titles and descriptions in Urdu or Roman Urdu for an online store, marketplace listing or social media shop, built from a fact sheet so size, fabric, care, delivery and return terms are correct and every claim can be proved. Use when someone asks for an Urdu product description, a Roman Urdu listing for clothes, lawn suits, food, cosmetics or home goods, a size chart in Urdu, or wants the product page to answer the questions customers keep asking on chat.
 license: MIT
 ---
 
-# Urdu Product Description
+# Urdu Product Descriptions for Online Stores
 
 In Pakistan many customers ask the same questions on chat before they order: kapra kaisa hai, size kya hai, rang same hoga, delivery kitne din mein, return ho sakta hai. A product description that answers these honestly sells more and gets fewer returns. A description that oversells gets cash-on-delivery orders refused at the door. This skill writes from facts, not from adjectives.
 
@@ -45,7 +45,7 @@ Never write these unless the user has evidence they can show a customer or a pla
 - Marketplaces often need English titles for search and may have rules on the language of the listing. Check the platform's seller rules.
 - A common pattern: English or Roman Urdu title with the words people type, then the description in the language your buyers prefer, with key facts as short bullet points.
 - Urdu script suits packaging, image text and older buyers; Roman Urdu suits social shops and chat. Keep one script per section.
-- Keep units the buyer uses: inches and feet for clothes and furniture are common in Pakistan, metres for unstitched fabric, kg and grams for food. Give both inches and cm on size charts if the user agrees.
+- Keep units the buyer uses: inches and feet for clothes and furniture are common in Pakistan, metres, or gaz (yards) in local markets, for unstitched fabric, kg and grams for food. Give both inches and cm on size charts if the user agrees.
 
 ## Layout of the description
 

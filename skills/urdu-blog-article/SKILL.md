@@ -1,10 +1,10 @@
 ---
 name: urdu-blog-article
-description: "Plans and writes an original long-form article in Urdu script for a blog or website: what Pakistani readers really search in English, Roman Urdu and Urdu, an answer-first outline, readable everyday Urdu, sourced facts, Urdu titles and meta text, and a short URL slug. Use when someone asks for an Urdu blog post or article, an Urdu \"how to\" guide, Urdu content for their website's SEO, or wants an English article rewritten as a real Urdu article rather than a translation."
+description: "Plans and writes an original Urdu blog post or article in Urdu script: the questions Pakistani readers really search in English, Roman Urdu and Urdu, an answer-first outline, readable everyday Urdu, sourced facts, an Urdu meta title and description, and a short Latin URL slug. Use when someone asks to write an Urdu blog post or article, an Urdu \"how to\" guide, Urdu SEO content for their website, or wants an English article rewritten as a real Urdu article rather than a translation."
 license: MIT
 ---
 
-# Urdu Blog Article
+# Urdu Blog Post and Article Writing
 
 Much of the Urdu web is copied, thin or machine translated, so a clear, original, well-sourced Urdu article stands out to readers and to search engines. Readers are mostly on phones, often on slow connections, and search in three ways: English, Roman Urdu and Urdu script. This skill plans the article around what readers ask and writes it in Urdu they read easily.
 

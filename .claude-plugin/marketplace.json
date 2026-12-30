@@ -1,6 +1,6 @@
 {
   "name": "urdu-content-skills",
-  "description": "Writing, translating and proofreading Urdu and Roman Urdu content. 16 skills.",
+  "description": "Writing Urdu content, English to Urdu translation, Roman Urdu spelling and Urdu proofreading. 16 skills.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -9,7 +9,7 @@
     {
       "name": "urdu-content-skills",
       "source": "./",
-      "description": "Writing, translating and proofreading Urdu and Roman Urdu content. 16 skills.",
+      "description": "Writing Urdu content, English to Urdu translation, Roman Urdu spelling and Urdu proofreading. 16 skills.",
       "category": "productivity"
     }
   ]

@@ -1,6 +1,6 @@
 ---
 name: urdu-to-english-translation
-description: "Translates Urdu or Roman Urdu into clear English while keeping what is easy to lose: kinship terms, honorifics, dropped subjects, \"kal\" as yesterday or tomorrow, lakh and crore, and people's own name spellings. Use when someone asks to translate Urdu to English, turn customer reviews, interviews, voice note transcripts, letters or Urdu news into English, or explain what an Urdu message means."
+description: "Translates Urdu or Roman Urdu into clear English while keeping what is easy to lose: kinship terms, honorifics, dropped subjects, \"kal\" as yesterday or tomorrow, lakh and crore, and people's own name spellings. Use when someone asks to translate Urdu to English, wants an English translation of customer reviews, interviews, voice note transcripts, letters or Urdu news, or asks what an Urdu or Roman Urdu message means in English."
 license: MIT
 ---
 

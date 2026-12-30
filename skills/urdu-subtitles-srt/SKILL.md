@@ -1,10 +1,10 @@
 ---
 name: urdu-subtitles-srt
-description: Creates and fixes Urdu or Roman Urdu subtitle files (SRT) so they read naturally, keep timing, show right-to-left punctuation correctly and stay within the platform's line and reading limits, and translates English subtitles into Urdu without breaking sentences across cues. Use when someone needs Urdu captions or subtitles for a video, an SRT file in Urdu, Urdu subtitles that show punctuation on the wrong side, or English subtitles turned into Urdu.
+description: Creates and fixes Urdu or Roman Urdu subtitle files (SRT) so they read naturally, keep timing, show right-to-left punctuation on the correct side and fit the platform's line and reading limits, and translates English subtitles into Urdu without breaking sentences across cues. Use when someone needs Urdu subtitles or captions for a video, an Urdu SRT file, has Urdu subtitles with the full stop or question mark on the wrong side, or wants English subtitles translated to Urdu.
 license: MIT
 ---
 
-# Urdu Subtitles (SRT)
+# Urdu Subtitles and SRT Files
 
 Subtitles are read in a second or two while the picture moves. Urdu adds its own problems: right-to-left text in players built for English, Nastaliq that may not be available in the player, and a verb that comes at the end of the sentence, which clashes with English subtitle splits. This skill produces SRT files that read well and display correctly.
 

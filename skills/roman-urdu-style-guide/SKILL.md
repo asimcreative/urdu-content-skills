@@ -1,10 +1,10 @@
 ---
 name: roman-urdu-style-guide
-description: Builds a Roman Urdu spelling style sheet for a brand or project and applies it, so each word is spelled one way everywhere instead of "hai, hy, he" in the same post. Use when someone asks to fix messy Roman Urdu, make spelling consistent, choose between "nahi" and "nahin", write a house style for Roman Urdu captions, or clean up posts, subtitles or chatbot replies written by several people.
+description: Builds a Roman Urdu spelling style guide for a brand or project and applies it, so each word is spelled one way everywhere instead of "hai, hy, he" in the same post. Use when someone asks for correct Roman Urdu spelling, wants to fix messy Roman Urdu, choose between "nahi" and "nahin" or "main" and "mein", write a house style for Roman Urdu captions, or clean up posts, subtitles or chatbot replies written by several people.
 license: MIT
 ---
 
-# Roman Urdu Style Guide
+# Roman Urdu Spelling Style Guide
 
 Roman Urdu has no official spelling. Every writer spells by ear, so one brand page can show "hai", "hy" and "he" in a single week. Readers cope, but mixed spelling looks careless, slows reading and splits search. The job here is to choose one readable spelling per word, write the choices down, and apply them everywhere.
 
@@ -61,7 +61,7 @@ Address: aap (never tum or tu) / other
 Word list: <table above, as approved>
 Always English: order, delivery, size, payment, ...
 Brand and product names: <exact spelling and capitals>
-Numbers and money: Rs 1,500 (no space rules, no "/-")  <or the brand's choice>
+Numbers and money: Rs 1,500 (space after Rs, comma for thousands, no "/-")  <or the brand's choice>
 Capitals: sentence case; do not capitalize every word
 Punctuation: normal English marks; one "!" at most; no "....."
 Emoji and hashtags: <policy>
